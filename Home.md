@@ -97,3 +97,4 @@ Object Index
 ------------
 
 * [IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) represents a date
+* [IIF](https://github.com/nunopicado/Reusable-Objects/wiki/IIF) represents a conditional value
