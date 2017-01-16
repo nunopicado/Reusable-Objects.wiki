@@ -26,3 +26,8 @@ ShowMessage(
 );
 ```
 > 17.01.16
+
+
+Source Code
+-----------
+https://github.com/nunopicado/Reusable-Objects/blob/master/Obj.SSI.IDate.pas
