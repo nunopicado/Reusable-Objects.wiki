@@ -44,7 +44,7 @@ IDate's default implementation, TDate, is immutable and thread safe
 Usage examples
 --------------
 
-```
+```delphi
 ShowMessage(
   TDate.New('01-16-2017')
        .AsFormattedString('yy.mm.dd')
@@ -53,7 +53,7 @@ ShowMessage(
 > 17.01.16
 
 
-```
+```delphi
 ShowMessage(
   TDate.New('01-16-2017')
        .AsString
@@ -62,7 +62,7 @@ ShowMessage(
 > 16-01-2017
 
 
-```
+```delphi
 ShowMessage(
   TDate.New('27-07-1977')
        .Years.ToString
@@ -71,7 +71,7 @@ ShowMessage(
 > 39
 
 
-```
+```delphi
 var BirthDay: TDateTime;
 //
 ShowMessage(
