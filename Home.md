@@ -96,4 +96,4 @@ Just create a pull request on the main repository whenever you want to submit.
 Object Index
 ------------
 
-* [IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IEdit)
+* [IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IEdit) represents a date
