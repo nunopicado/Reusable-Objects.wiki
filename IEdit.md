@@ -46,6 +46,17 @@ ShowMessage(
 > 39
 
 
+```
+var BirthDay: TDateTime;
+//
+ShowMessage(
+  TDate.New(BirthDay)
+       .Years.ToString
+);
+```
+> 39
+
+
 Source Code
 -----------
 https://github.com/nunopicado/Reusable-Objects/blob/master/Obj.SSI.IDate.pas
