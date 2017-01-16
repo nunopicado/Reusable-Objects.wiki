@@ -16,8 +16,8 @@ Immutability and Thread Safety
 IDate's default implementation, TDate, is immutable and thread safe
 
 
-Usage example
--------------
+Usage examples
+--------------
 
 ```
 ShowMessage(
@@ -26,6 +26,24 @@ ShowMessage(
 );
 ```
 > 17.01.16
+
+
+```
+ShowMessage(
+  TDate.New('01-16-2017')
+       .AsString
+);
+```
+> 16-01-2017
+
+
+```
+ShowMessage(
+  TDate.New('27-07-1977')
+       .Years.ToString
+);
+```
+> 39
 
 
 Source Code
