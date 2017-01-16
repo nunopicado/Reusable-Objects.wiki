@@ -10,6 +10,31 @@ It can be created from a TDateTime or a variant field which it will try to conve
 Its behaviour will allow to use the date as a TDateTime, a String (formatted as per your regional profile), a custom formatted string, or as a number of days, weeks, months or years until the current date.
 
 
+Constructors
+------------
+
+* `New(aDate: TDateTime): IDate` accepts a **TDateTime** argument
+* `New(aDate: String): IDate` accepts a **string** argument, and will try to convert it to a **TDateTime**
+
+
+Behaviour
+---------
+
+* `Value` returns the date itself as a **TDateTime**
+* `AsString` returns the date formatted accordingly to the devices regional profile
+* `AsFormattedString(Mask: String)` takes a string argument with a date mask and returns the date accordingly to that format
+* `Days` returns the number of days between now and the date
+* `Weeks` returns the number of weeks between now and the date
+* `Months` returns the number of months between now and the date
+* `Years` returns the number of years between now and the date
+
+
+Exceptions
+----------
+
+* `EVariantTypeCastError` when an invalid date is passed as a **string** argument in the constructor
+
+
 Immutability and Thread Safety
 ------------------------------
 
