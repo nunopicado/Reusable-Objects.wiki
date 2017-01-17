@@ -76,11 +76,11 @@ Num1 := 18;
 Num2 := 23;
 //
 Max := TIF<Integer>.New(
-                        Num1 > Num2, 
-                        Num1, 
-                        Num2
-                       )
-                   .Eval;
+         Num1 > Num2, 
+         Num1, 
+         Num2 
+       )
+       .Eval;
 ```
 > 23
 
@@ -88,3 +88,7 @@ Max := TIF<Integer>.New(
 Source Code
 -----------
 https://github.com/nunopicado/Reusable-Objects/blob/master/Obj.SSI.IIF.pas
+
+
+
+Back to [Object Index](https://github.com/nunopicado/Reusable-Objects/wiki)
