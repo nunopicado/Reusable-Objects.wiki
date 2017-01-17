@@ -17,7 +17,7 @@ Object Creation / State
 * `New(aDate: String): IDate` accepts a **string** argument, and will try to convert it to a **TDateTime**
 
 
-Object Behaviour
+Object Behavior
 ----------------
 
 * `Value` returns the date itself as a **TDateTime**
