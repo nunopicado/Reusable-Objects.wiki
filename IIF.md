@@ -9,16 +9,37 @@ IIF is an object which allows you to use an ***if*** statement inside an express
 Its *generic* nature allows usage with several data types for different expressions.
 
 
-Constructors
-------------
+Object Creation / State
+-----------------------
 
 * `New(const Condition: Boolean; const ValueIfTrue, ValueIfFalse: T): IIF<T>;` accepts a **Boolean** condition as its first argument, and two *generic* arguments with whichever data type the object is initialized with.
 
 
-Behaviour
----------
+Object Behaviour
+----------------
 
 * `Eval` returns one of the *generic* values passed as argument to the constructor, accordingly with the evaluation of the condition.
+
+
+Platform Support
+----------------
+
+* Known to work: Win32
+* Known not to work: n/a
+
+
+Compiler Support
+----------------
+
+* Known to work: Delphi 10 Seattle
+* Known not to work: n/a
+
+
+Dependencies
+------------
+
+* *RTL*
+* *Generics*
 
 
 Immutability and Thread Safety
