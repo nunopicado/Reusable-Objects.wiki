@@ -15,7 +15,7 @@ Object Creation / State
 * `New(const Condition: Boolean; const ValueIfTrue, ValueIfFalse: T): IIF<T>;` accepts a **Boolean** condition as its first argument, and two *generic* arguments with whichever data type the object is initialized with.
 
 
-Object Behaviour
+Object Behavior
 ----------------
 
 * `Eval` returns one of the *generic* values passed as argument to the constructor, accordingly with the evaluation of the condition.
