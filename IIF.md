@@ -76,11 +76,11 @@ Num1 := 18;
 Num2 := 23;
 //
 Max := TIF<Integer>.New(
-         Num1 > Num2, 
-         Num1, 
-         Num2 
-       )
-       .Eval;
+                        Num1 > Num2, 
+                        Num1, 
+                        Num2 
+                       )
+                   .Eval;
 ```
 > 23
 
