@@ -1,24 +1,24 @@
-IClipBoard (FMX)
+IClipboard (FMX)
 ================
 
 
 Description
 -----------
 
-IClipBoard is an object which allows you to save and retrieve a *string* value to and from the clipboard.
+IClipboard is an object which allows you to save and retrieve a *string* value to and from the clipboard.
 
 
 Object Creation / State
 -----------------------
 
-* `New(Value: String): IClipboard` accepts a *string* value which will be saved to the clipboard.
-* `Copy(Value: String): IClipboard` is just an alias to `New(Value: String): IClipboard`.
+* `New: IClipboard` instantiates the clipboard.
 
 
-Object Behaviour
+Object Behavior
 ----------------
 
-* `Paste` retrives from the clipboard the previously saved value.
+* `Copy(Value: String)` copies a string value to the clipboard
+* `Paste` retrieves from the clipboard the previously saved value.
 
 
 Platform Support
@@ -45,14 +45,14 @@ Dependencies
 Immutability and Thread Safety
 ------------------------------
 
-IClipBoard's default implementation, TClipBoard, is immutable and thread safe
+IClipBoard's default implementation is not immutable, since Copy does not create a new instance of the object. However, it is thread safe, since clipboard memory management is handled by the OS.
 
 
 Usage examples
 --------------
 
 ```delphi
-Clp := TClipBoard.Copy('Xpto');
+Clp := TClipBoard.New.Copy('Xpto');
 //
 ShowMessage(Clp.Paste);
 ```
