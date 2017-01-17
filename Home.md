@@ -96,6 +96,6 @@ Just create a pull request on the main repository whenever you want to submit.
 Object Index
 ------------
 
-* [IClipboard](https://github.com/nunopicado/Reusable-Objects/wiki/IClipBoard-(FMX)) copies and pastes a value to and from the OS clipboard
+* [IClipboard (FMX)](https://github.com/nunopicado/Reusable-Objects/wiki/IClipBoard-(FMX)) copies and pastes a value to and from the OS clipboard
 * [IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) represents a date
 * [IIF](https://github.com/nunopicado/Reusable-Objects/wiki/IIF) represents a conditional value
