@@ -51,6 +51,13 @@ Immutability and Thread Safety
 ICurrency's default implementation, *TCurrency*, is immutable and thread safe
 
 
+Decorators
+----------
+
+* `TDiscount.New(Origin: ICurrency; const Discount: Single)` applies a discount percentage to the value
+* `TTax.New(Origin: ICurrency; const Tax: Single)` applies or removes a tax percentage to the value
+
+
 Usage examples
 --------------
 
@@ -75,6 +82,42 @@ ShowMessage(
 );
 ```
 > 0.00 €
+
+
+```delphi
+ShowMessage(
+  TDiscount.New(
+    TCurrency.New(100),
+    20
+  )
+  .AsString
+);
+```
+> 80.00 €
+
+
+```delphi
+ShowMessage(
+  TTax.New(
+    TCurrency.New(100),
+    23
+  )
+  .AsString
+);
+```
+> 123.00 €
+
+
+```delphi
+ShowMessage(
+  TTax.New(
+    TCurrency.New(123),
+    -23
+  )
+  .AsString
+);
+```
+> 100.00 €
 
 
 Source Code
