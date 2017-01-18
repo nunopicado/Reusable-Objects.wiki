@@ -96,6 +96,7 @@ Just create a pull request on the main repository whenever you want to submit.
 Object Index
 ------------
 
+* [IBase64](https://github.com/nunopicado/Reusable-Objects/wiki/IBase64) encodes or decodes a Base64 string
 * [IClipboard (FMX)](https://github.com/nunopicado/Reusable-Objects/wiki/IClipBoard-(FMX)) copies and pastes a value to and from the OS clipboard
 * [ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) represents a monetary value
 * [IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) represents a date
