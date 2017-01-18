@@ -41,7 +41,7 @@ Dependencies
 
 * *RTL*
 * Jedi WinAPI
-* Reusable Objects (IBase64)
+* Reusable Objects ([IBase64](https://github.com/nunopicado/Reusable-Objects/wiki/IBase64))
 
 
 Immutability and Thread Safety
