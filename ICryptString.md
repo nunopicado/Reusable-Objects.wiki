@@ -73,7 +73,7 @@ ShowMessage(
 
 Source Code
 -----------
-https://github.com/nunopicado/Reusable-Objects/blob/master/Obj.SSI.IBase64.pas
+https://github.com/nunopicado/Reusable-Objects/blob/master/Obj.SSI.ICryptString.pas
 
 
 
