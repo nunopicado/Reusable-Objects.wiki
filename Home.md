@@ -12,7 +12,7 @@ collection contains a great deal of small, highly re-usable classes.
 In each unit you will find as a preffix the list of dependencies, so you can 
 quickly evaluate if it suits your needs.
 
-Under **UnitTest** there is a test project using the **DUnit** testing framework.
+Under **Test** there is a test project using the **DUnit** testing framework.
 
 
 Installation
@@ -26,9 +26,10 @@ your IDE Library settings (recommended).
 Documentation
 -------------
 
-In addition to any **README.MD** files which may be found in various locations in
-the **Reusable Objects** repository, additional documentation might be available 
+In addition to the **README.MD** file which may be found in the root of the 
+**Reusable Objects** repository, additional documentation might be available 
 in each unit when necessary.
+There is also this wiki, yours truly, to guide you with a per-object info.
 
 
 External Dependencies
@@ -36,6 +37,20 @@ External Dependencies
 
 There is no common dependency for every object class. Each one will have different
 requirements, and will state them in the unit itself.
+Still, it will be common across several objects the dependency on other Reusable
+Objects, so adding a single unit is not recommended. The entire **Reusable Objects**
+source path is the preferred method.
+Some objects may be so specific as to require third party components and libraries,
+even some commercial licences. This means those specific RO's will not be available
+for anyone who does not own those licenses. Keep in mind that these objects are 
+stand-alone, and you can still use any of the other objects.
+
+One of the objectives of this project is to encapsulate dependencies, so you don't 
+have to have those dependencies spread across your code base. With this in mind, 
+all dependencies will, hopefully, be stringed to the **implementation** section 
+of the units holding the implementation of each object (the Classes).
+Sometimes this is not possible without creating proxies for some of those
+dependencies, which will be created as needed or as time allows it.
 
 
 Use Guide
@@ -48,15 +63,17 @@ All these objects are interface based, which means object memory is always
 managed and freed automatically. You don't ever have to call `Free` or `FreeAndNil`
 on any of these objects.
 
-Another important issue is that you don't ever instantiate any of them with its 
-constructors. Any constructor you may find are for self-use only.
-Every object has one (or more) class functions named `New` that act in fact as a 
-constructor.
+Another important issue is that you should not ever instantiate any of them 
+with its constructors. Any constructor you may find are for internal use only.
+Every object has one (or more) class functions named `New` (or some derivative of
+that) that act in fact as a constructor.
 The idea behind this approach is to force an interface instance, instead of a 
 implementation class instance, thus avoiding memory leaks even when you don't 
 have a variable to hold that instance.
-This method and all its advantages I owe to **Marco Douglas Santos**, a great 
+This method and all its advantages I owe to **Marcos Douglas Santos**, a great 
 **Object Pascal** developer which came up with this elegant approach.
+If you do use the constructors of each object, you accept responsibility to use
+them as you would any other class, freeing memory if and when required.
 
 Seldom will you find procedures or properties in these objects.
 All methods will tend to be functions, and most of these will return the object
@@ -65,9 +82,7 @@ statement.
 
 Some objects are merely interfaced versions of existing components, and aim to
 allow a more streamlined runtime creation, without the need to free it's memory
-when it stops being needed. Of these, some will have a special function, `Obj`, 
-which will expose the object itself to allow compatibility use with other 
-components.
+when it stops being needed.
 
 
 Licence Agreement
@@ -93,12 +108,90 @@ possible, etc.
 Just create a pull request on the main repository whenever you want to submit.
 
 
-Object Index
-------------
+Interfaces vs Classes
+---------------------
 
-* [IBase64](https://github.com/nunopicado/Reusable-Objects/wiki/IBase64) encodes or decodes a Base64 string
-* [IClipboard (FMX)](https://github.com/nunopicado/Reusable-Objects/wiki/IClipBoard-(FMX)) copies and pastes a value to and from the OS clipboard
-* [ICryptString](https://github.com/nunopicado/Reusable-Objects/wiki/ICryptString) encrypts or decrypts a string
+Not every object in this repository is made upon a interface/class duality. 
+There are several objects that might have more than one implementation, fitting
+different purposes, when doing so is coherent with the spirit of the project.
+This means you will have more classes than interfaces. At the prefix disclaimer
+of each unit, some information will be given as to what purpose it fits.
+
+
+Decorators and Helpers
+----------------------
+
+The fact that all these objects are interface-based also means they are decorable.
+Some objects will include some decorators for specific tasks. You can always add 
+more of them, if you require.
+There are also some Helpers. Helpers do fall out of scope of the spirit of this 
+project, but they are nonetheless sometimes needed, for instance, for compatibility
+with older versions of Delphi.
+
+
+Sections
+--------
+
+Even if, hopefully, every interface is free of dependencies of any kind, its
+implementations are not. Different implementations may target different platforms,
+frameworks, or even the dependencies themselves.
+This means that the implementations of the objects will be divided in categories 
+whenever they are incompatible with the main branch of the project.
+So the source code folder has the following sub-folders:
+
+* **Android** (implementations targeting specifically the Android platform)
+* **FMX** (implementations based on the FireMonkey framework)
+* **SSI** (this is the main branch, where most object implementations are based)
+* **VCL** (implementations based on the Visual Component Library framework)
+* **DB** (This is a special case that will be eradicated in the future. These are
+database connection and access objects, that belong in the main branch, but are
+separated for convenience because there are several units targeting the same
+group of objects)
+
+* **Intf** is the folder where all interface units are located
+
+
+Object Index (Interfaces)
+-------------------------
+
+* [ISMSReport](https://github.com/nunopicado/Reusable-Objects/wiki/ISMSReport) represents the SMS sending report processor in Android
+* [IByteSequence](https://github.com/nunopicado/Reusable-Objects/wiki/IByteSequence) represents a byte sequence
+* [ICertificate](https://github.com/nunopicado/Reusable-Objects/wiki/ICertificate) represents a security certificate
+* [IClipboard](https://github.com/nunopicado/Reusable-Objects/wiki/IClipboard) represents the OS clipboard area
+* [ICOMPort](https://github.com/nunopicado/Reusable-Objects/wiki/ICOMPort) represents a COM port
+* [IConstraints](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) represents a constraint/validation infra-structural construct
+* [ICryptString](https://github.com/nunopicado/Reusable-Objects/wiki/ICryptString) represents a cryptable/decryptable string
+* [ICSVString](https://github.com/nunopicado/Reusable-Objects/wiki/ICSVString) represents a comma delimited string
 * [ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) represents a monetary value
+* [IDataStream](https://github.com/nunopicado/Reusable-Objects/wiki/IDataStream) represents non-classified data
 * [IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) represents a date
+* [IDisplay](https://github.com/nunopicado/Reusable-Objects/wiki/IDisplay) represents a serial POS client display
+* [IEmailAddress](https://github.com/nunopicado/Reusable-Objects/wiki/IEmailAddress) represents an email address
+* [IEnum](https://github.com/nunopicado/Reusable-Objects/wiki/IEnum) represents an enumerator
+* [IFactory](https://github.com/nunopicado/Reusable-Objects/wiki/IFactory) represents an abstract object factory
+* [IFile](https://github.com/nunopicado/Reusable-Objects/wiki/IFile) represents a file
+* [IGeoCoordinate](https://github.com/nunopicado/Reusable-Objects/wiki/IGeoCoordinate) represents a geographical coordinate
+* [IHideable](https://github.com/nunopicado/Reusable-Objects/wiki/IHideable) represents an hideable visual object
 * [IIF](https://github.com/nunopicado/Reusable-Objects/wiki/IIF) represents a conditional value
+* [IMail](https://github.com/nunopicado/Reusable-Objects/wiki/IMail) represents an sendable email
+* [IMatrix](https://github.com/nunopicado/Reusable-Objects/wiki/IMatrix) represents a matrix of generic values
+* [IMBReference](https://github.com/nunopicado/Reusable-Objects/wiki/IMBReference) represents a Portuguese ATM payment reference
+* [INetworkNode](https://github.com/nunopicado/Reusable-Objects/wiki/INetworkNode) represents a network device
+* [IPostalAddress](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalAddress) represents a Postal Address
+* [IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) represents a Postal Code
+* [IPrinters](https://github.com/nunopicado/Reusable-Objects/wiki/IPrinters) represents the list of system printers
+* [IRandomKey](https://github.com/nunopicado/Reusable-Objects/wiki/IRandomKey) represents a random key password
+* [IRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) represents a generic range of values
+* [IRSASignature](https://github.com/nunopicado/Reusable-Objects/wiki/IRSASignature) represents a RSA signature
+* [IScale](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) represents a serial POS scale
+* [ISMS](https://github.com/nunopicado/Reusable-Objects/wiki/ISMS) represents a SMS
+* [ISNTPTime](https://github.com/nunopicado/Reusable-Objects/wiki/ISNTPTime) represents a SMTP based date
+* [ISoapRequest](https://github.com/nunopicado/Reusable-Objects/wiki/ISoapRequest) represents a SOAP request
+* [IStringMask](https://github.com/nunopicado/Reusable-Objects/wiki/IStringMask) represents a string mask
+* [IStringStat](https://github.com/nunopicado/Reusable-Objects/wiki/IStringStat) represents a string statistics agent
+* [ITimer](https://github.com/nunopicado/Reusable-Objects/wiki/ITimer) represents a timer
+* [IURL](https://github.com/nunopicado/Reusable-Objects/wiki/IURL) represents an URL
+* [IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a generic value
+* [IVATNumber](https://github.com/nunopicado/Reusable-Objects/wiki/IVATNumber) represents a VAT number
+* [IXPath](https://github.com/nunopicado/Reusable-Objects/wiki/IXPath) represents a XPath browser
+* [IZDate](https://github.com/nunopicado/Reusable-Objects/wiki/IZDate) represents a XML formatted date 
