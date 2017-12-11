@@ -288,29 +288,29 @@ Decorators Index
 ----------------
 
 * [TAES128, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) encrypts an IString with AES128 protocol
-* [TBase64, decorates IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) encodes an IValue<AnsiString> to Base64
-* [TUnBase64, decorates IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) decodes an IValue<AnsiString> from Base64
-* [TUTC, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns a date converted to UTC timezone
-* [TXMLTime, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns a date converted to XML ready date format
-* [TFormattedDate, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns a date in a specified format
-* [TMonthsAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of months spanned between an IDate and the current date
-* [TWeeksAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of weeks spanned between an IDate and the current date
-* [TDaysAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of days spanned between an IDate and the current date
-* [TDiscount, decorates ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) performs a discount calculation on an ICurrency object
-* [TTax, decorates ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) performs a tax calculation on an ICurrency object
-* [TZipString, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) compresses an IString with ZIP algorithm
-* [TUnZipString, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) decompresses an IString with ZIP algorithm
-* [TNumbersOnly, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) strips an IString of any non numeric characters
-* [TGroupDigits, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) groups characters on a string in a specified number of characters per group
-* [TCut, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) cuts from the end of a string value a specified number of characters
-* [TDefault, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) returns a default string value when the decorated string is empty
-* [TAutoRequest, decorates IScale](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) performs a timed repetitive request to a scale, initiated upon connection
-* [TPTCP7, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns both main and sub parts of a portuguese postal code without the separator
-* [TPTCP4, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns only the main part of a portuguese postal code
-* [TPTCP3, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns only the sub part of a portuguese postal code
-* [TAggregatedIntegerRange, decorates IIntegerRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) allows using IIntegerRange as an aggregated value
-* [TAggregatedFloatRange, implements IFloatRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) allows using IFloatRange as an aggregated value
 * [TAggregatedCharRange, implements ICharRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) allows using ICharRange as an aggregated value
+* [TAggregatedFloatRange, implements IFloatRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) allows using IFloatRange as an aggregated value
+* [TAggregatedIntegerRange, decorates IIntegerRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) allows using IIntegerRange as an aggregated value
+* [TAutoRequest, decorates IScale](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) performs a timed repetitive request to a scale, initiated upon connection
+* [TBase64, decorates IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) encodes an IValue<AnsiString> to Base64
+* [TCut, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) cuts from the end of a string value a specified number of characters
+* [TDaysAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of days spanned between an IDate and the current date
+* [TDefault, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) returns a default string value when the decorated string is empty
+* [TDiscount, decorates ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) performs a discount calculation on an ICurrency object
+* [TFormattedDate, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns a date in a specified format
+* [TGroupDigits, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) groups characters on a string in a specified number of characters per group
+* [TMonthsAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of months spanned between an IDate and the current date
+* [TNumbersOnly, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) strips an IString of any non numeric characters
+* [TPTCP3, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns only the sub part of a portuguese postal code
+* [TPTCP4, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns only the main part of a portuguese postal code
+* [TPTCP7, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns both main and sub parts of a portuguese postal code without the separator
+* [TTax, decorates ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) performs a tax calculation on an ICurrency object
+* [TUnBase64, decorates IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) decodes an IValue<AnsiString> from Base64
+* [TUnZipString, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) decompresses an IString with ZIP algorithm
+* [TUTC, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns a date converted to UTC timezone
+* [TWeeksAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of weeks spanned between an IDate and the current date
+* [TXMLTime, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns a date converted to XML ready date format
+* [TZipString, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) compresses an IString with ZIP algorithm
 
 
 Utility classes
