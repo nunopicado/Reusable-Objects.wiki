@@ -237,8 +237,20 @@ Implementation Index (Classes)
 * [TEmailAddress, implements IEmailAddress](https://github.com/nunopicado/Reusable-Objects/wiki/IEmailAddress) handles email address string values
 * [TDisplay, implements IDisplay](https://github.com/nunopicado/Reusable-Objects/wiki/IDisplay) handles communication with a Client Display
 * [TDate, implements IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) handles a date/time value
-* [TDecorableDate, implements IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) allows fast decorators for IDate
-
+* [TDecorableDate, implements IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) allows fast decorating IDate
+* [TDataStream, implements IDataStream](https://github.com/nunopicado/Reusable-Objects/wiki/IDataStream) holds a datastream, created from and saved to various formats and sources
+* [TCurrency, implements ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) holds a currency value
+* [TDecorableCurrency, implements ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) allows fast decorating ICurrency
+* [TCSVString, implements ICSVString](https://github.com/nunopicado/Reusable-Objects/wiki/ICSVString) handles a comma delimited string
+* [TCryptString, implements ICryptString](https://github.com/nunopicado/Reusable-Objects/wiki/ICryptString) encrypts and decrypts a string
+* [TError, implements IError](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) handles a validation constraint error
+* [TErrorList, implements IErrorList](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) handles a validation constraint error list
+* [TGenericConstraint, implements IConstraint](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) handles a validation constraint
+* [TConstraintResult, implements IConstraintResult](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) handles the result output of a validation constraint
+* [TConstraints, implements IConstraints](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) handles a list of validation constraints
+* [TCertificate, implements ICertificate](https://github.com/nunopicado/Reusable-Objects/wiki/ICertificate) handles a security certificate data using WinCrypt
+* [TZDate, implements IZDate](https://github.com/nunopicado/Reusable-Objects/wiki/IZDate) returns a date converted to XML ready date format
+* [TXPath, implements IXPath](https://github.com/nunopicado/Reusable-Objects/wiki/IXPath) browses for XML nodes using XPath
 
 
 Decorators Index
@@ -253,3 +265,13 @@ Decorators Index
 * [TMonthsAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of months spanned between an IDate and the current date
 * [TWeeksAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of weeks spanned between an IDate and the current date
 * [TDaysAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of days spanned between an IDate and the current date
+* [TDiscount, decorates ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) performs a discount calculation on an ICurrency object
+* [TTax, decorates ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) performs a tax calculation on an ICurrency object
+* [TZipString, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) compresses an IString with ZIP algorithm
+* [TUnZipString, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) decompresses an IString with ZIP algorithm
+
+
+Utility classes
+---------------
+
+* [Using](https://github.com/nunopicado/Reusable-Objects/wiki/Using) allows performing a set of instructions on an un-interfaced class, while handling freeing that class memory automatically when all instructions are completed
