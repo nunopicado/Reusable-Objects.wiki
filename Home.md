@@ -251,6 +251,37 @@ Implementation Index (Classes)
 * [TCertificate, implements ICertificate](https://github.com/nunopicado/Reusable-Objects/wiki/ICertificate) handles a security certificate data using WinCrypt
 * [TZDate, implements IZDate](https://github.com/nunopicado/Reusable-Objects/wiki/IZDate) returns a date converted to XML ready date format
 * [TXPath, implements IXPath](https://github.com/nunopicado/Reusable-Objects/wiki/IXPath) browses for XML nodes using XPath
+* [TValue, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a generic value
+* [TBoolean, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Boolean value
+* [TChar, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Char value
+* [TString, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a String value
+* [TByte, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Byte value
+* [TWord, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Byte value
+* [TLongWord, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a LongWord value
+* [TInteger, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds an Integer value
+* [TInt64, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds an Int64 value
+* [TReal, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Real value
+* [TSingle, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Single value
+* [TDouble, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Double value
+* [TURL, implements IURL](https://github.com/nunopicado/Reusable-Objects/wiki/IURL) holds an URL, allows its validation
+* [TStringStat, implements IStringStat](https://github.com/nunopicado/Reusable-Objects/wiki/IStringStat) returns statistics for a string
+* [TStringMask, implements IStringMask](https://github.com/nunopicado/Reusable-Objects/wiki/IStringMask) applies a mask to a given string
+* [TDecorableIString, implements IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) allows fast decorating IString
+* [TSoapRequest, implements ISoapRequest](https://github.com/nunopicado/Reusable-Objects/wiki/ISoapRequest) handles a SOAP request, and its response
+* [TSNTPTime, implements ISNTPTime](https://github.com/nunopicado/Reusable-Objects/wiki/ISNTPTime) fetches a date/time value from a specified NTP server
+* [TSNTPTimePool, implements ISNTPTime](https://github.com/nunopicado/Reusable-Objects/wiki/ISNTPTime) fetches a date/time value from a list of NTP servers
+* [TScale, implements IScale](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) handles communication with a serial scale
+* [TRSASignature, implements IRSASignature](https://github.com/nunopicado/Reusable-Objects/wiki/IRSASignature) signs a string with RSA protocol
+* [TNetworkNode, implements INetworkNode](https://github.com/nunopicado/Reusable-Objects/wiki/INetworkNode) handles a network device node
+* [TPostalAddress, implements IPostalAddress](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalAddress) handles postal address values
+* [TPTPostalCode, implements IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) handles portuguese postal codes
+* [TDecorablePostalCode, implements IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) allows fast decorating IPostalCode
+* [TPTVATNumber, implements IVATNumber](https://github.com/nunopicado/Reusable-Objects/wiki/IVATNumber) handles a portuguese VAT number
+* [TRandomKey, implements IRandomKey](https://github.com/nunopicado/Reusable-Objects/wiki/IRandomKey) generates a random key with a determined number of bits
+* [TRange, implements IIntegerRange, IFloatRange, ICharRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) handles a range of Integer, Float or Char ordinal values
+* [TIntegerRange, implements IIntegerRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) handles a range of Integer ordinal values
+* [TFloatRange, implements IFloatRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) handles a range of Float ordinal values
+* [TCharRange, implements ICharRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) handles a range of Char ordinal values
 
 
 Decorators Index
@@ -269,6 +300,14 @@ Decorators Index
 * [TTax, decorates ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) performs a tax calculation on an ICurrency object
 * [TZipString, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) compresses an IString with ZIP algorithm
 * [TUnZipString, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) decompresses an IString with ZIP algorithm
+* [TNumbersOnly, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) strips an IString of any non numeric characters
+* [TGroupDigits, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) groups characters on a string in a specified number of characters per group
+* [TCut, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) cuts from the end of a string value a specified number of characters
+* [TDefault, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) returns a default string value when the decorated string is empty
+* [TAutoRequest, decorates IScale](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) performs a timed repetitive request to a scale, initiated upon connection
+* [TPTCP7, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns both main and sub parts of a portuguese postal code without the separator
+* [TPTCP4, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns only the main part of a portuguese postal code
+* [TPTCP3, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns only the sub part of a portuguese postal code
 
 
 Utility classes
