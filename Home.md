@@ -223,13 +223,33 @@ Object Index (Interfaces)
 Implementation Index (Classes)
 ------------------------------
 
-* [TByteSequence, implements IByteSequence](https://github.com/nunopicado/Reusable-Objects/wiki/IByteSequence) Creates a list of bytes from a string or decimal sequence
+* [TByteSequence, implements IByteSequence](https://github.com/nunopicado/Reusable-Objects/wiki/IByteSequence) creates a list of bytes from a string or decimal sequence
+* [TMBReference, implements IMBReference](https://github.com/nunopicado/Reusable-Objects/wiki/IMBReference) generates an MB (Portuguese ATM) payment reference
+* [TMatrix, implements IMatrix](https://github.com/nunopicado/Reusable-Objects/wiki/IMatrix) generic Bidimensional List of items
+* [TMailMessage, implements IMailMessage](https://github.com/nunopicado/Reusable-Objects/wiki/IMailMessage) creates an email message
+* [TMailServer, implements IMailServer](https://github.com/nunopicado/Reusable-Objects/wiki/IMailMessage) handles sending email messages through an email server
+* [TIf, implements IIf](https://github.com/nunopicado/Reusable-Objects/wiki/IIf) returns one of two values based on a condition
+* [TGetHTTP, implements IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) performs a GET action on a given URL
+* [TGeoCoordinate, implements IGeoCoordinate](https://github.com/nunopicado/Reusable-Objects/wiki/IGeoCoordinate) holds a geographical coordinate
+* [TFile, implements IFile](https://github.com/nunopicado/Reusable-Objects/wiki/IFile) opens a file for reading, gets its content and info
+* [TFactory, implements IFactory](https://github.com/nunopicado/Reusable-Objects/wiki/IFactory) implements a generic object factory
+* [TEnum, implements IEnum](https://github.com/nunopicado/Reusable-Objects/wiki/IEnum) retrieves available information to and from an enumerated value
+* [TEmailAddress, implements IEmailAddress](https://github.com/nunopicado/Reusable-Objects/wiki/IEmailAddress) handles email address string values
+* [TDisplay, implements IDisplay](https://github.com/nunopicado/Reusable-Objects/wiki/IDisplay) handles communication with a Client Display
+* [TDate, implements IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) handles a date/time value
+* [TDecorableDate, implements IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) allows fast decorators for IDate
 
 
 
 Decorators Index
 ----------------
 
-* [TAES128, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) Encrypts an IString with AES128 protocol
-* [TBase64, decorates IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) Encodes an IValue<AnsiString> to Base64
-* [TUnBase64, decorates IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) Decodes an IValue<AnsiString> from Base64
+* [TAES128, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) encrypts an IString with AES128 protocol
+* [TBase64, decorates IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) encodes an IValue<AnsiString> to Base64
+* [TUnBase64, decorates IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) decodes an IValue<AnsiString> from Base64
+* [TUTC, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns a date converted to UTC timezone
+* [TXMLTime, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns a date converted to XML ready date format
+* [TFormattedDate, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns a date in a specified format
+* [TMonthsAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of months spanned between an IDate and the current date
+* [TWeeksAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of weeks spanned between an IDate and the current date
+* [TDaysAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of days spanned between an IDate and the current date
