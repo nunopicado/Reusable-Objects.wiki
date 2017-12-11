@@ -154,26 +154,42 @@ group of objects)
 Object Index (Interfaces)
 -------------------------
 
-* [ISMSReport](https://github.com/nunopicado/Reusable-Objects/wiki/ISMSReport) represents the SMS sending report processor in Android
+* [IBoolean](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Boolean value
+* [IByte](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Byte value
 * [IByteSequence](https://github.com/nunopicado/Reusable-Objects/wiki/IByteSequence) represents a byte sequence
 * [ICertificate](https://github.com/nunopicado/Reusable-Objects/wiki/ICertificate) represents a security certificate
+* [IChar](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Char value
+* [ICharRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) represents a range of Char values
 * [IClipboard](https://github.com/nunopicado/Reusable-Objects/wiki/IClipboard) represents the OS clipboard area
 * [ICOMPort](https://github.com/nunopicado/Reusable-Objects/wiki/ICOMPort) represents a COM port
-* [IConstraints](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) represents a constraint/validation infra-structural construct
+* [IConstraint](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) represents a validation constraint
+* [IConstraintResult](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) represents the result output of a validation constraint
+* [IConstraints](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) represents a list of validation constraints
 * [ICryptString](https://github.com/nunopicado/Reusable-Objects/wiki/ICryptString) represents a cryptable/decryptable string
+* [ICryptStringFactory](https://github.com/nunopicado/Reusable-Objects/wiki/ICryptString) represents a factory that builds ICryptString objects
 * [ICSVString](https://github.com/nunopicado/Reusable-Objects/wiki/ICSVString) represents a comma delimited string
 * [ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) represents a monetary value
 * [IDataStream](https://github.com/nunopicado/Reusable-Objects/wiki/IDataStream) represents non-classified data
 * [IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) represents a date
 * [IDisplay](https://github.com/nunopicado/Reusable-Objects/wiki/IDisplay) represents a serial POS client display
+* [IDouble](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Float value
 * [IEmailAddress](https://github.com/nunopicado/Reusable-Objects/wiki/IEmailAddress) represents an email address
 * [IEnum](https://github.com/nunopicado/Reusable-Objects/wiki/IEnum) represents an enumerator
+* [IError](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) represents a validation constraint error
+* [IErrorList](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) represents a list of validation constraint errors
 * [IFactory](https://github.com/nunopicado/Reusable-Objects/wiki/IFactory) represents an abstract object factory
 * [IFile](https://github.com/nunopicado/Reusable-Objects/wiki/IFile) represents a file
+* [IFloatRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) represents a range of Extended values
 * [IGeoCoordinate](https://github.com/nunopicado/Reusable-Objects/wiki/IGeoCoordinate) represents a geographical coordinate
 * [IHideable](https://github.com/nunopicado/Reusable-Objects/wiki/IHideable) represents an hideable visual object
-* [IIF](https://github.com/nunopicado/Reusable-Objects/wiki/IIF) represents a conditional value
-* [IMail](https://github.com/nunopicado/Reusable-Objects/wiki/IMail) represents an sendable email
+* [IIf](https://github.com/nunopicado/Reusable-Objects/wiki/IIf) represents a conditional value
+* [IIfFactory](https://github.com/nunopicado/Reusable-Objects/wiki/IIf) represents a factory that created the IIf object
+* [IInt64](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents an Int64 value
+* [IInteger](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents an Integer value
+* [IIntegerRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) represents a range of Integer values
+* [ILongWord](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a LongWord value
+* [IMailMessage](https://github.com/nunopicado/Reusable-Objects/wiki/IMailMessage) represents an email message
+* [IMailServer](https://github.com/nunopicado/Reusable-Objects/wiki/IMailMessage) represents an email sender
 * [IMatrix](https://github.com/nunopicado/Reusable-Objects/wiki/IMatrix) represents a matrix of generic values
 * [IMBReference](https://github.com/nunopicado/Reusable-Objects/wiki/IMBReference) represents a Portuguese ATM payment reference
 * [INetworkNode](https://github.com/nunopicado/Reusable-Objects/wiki/INetworkNode) represents a network device
@@ -182,11 +198,17 @@ Object Index (Interfaces)
 * [IPrinters](https://github.com/nunopicado/Reusable-Objects/wiki/IPrinters) represents the list of system printers
 * [IRandomKey](https://github.com/nunopicado/Reusable-Objects/wiki/IRandomKey) represents a random key password
 * [IRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) represents a generic range of values
+* [IReal](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Real value
 * [IRSASignature](https://github.com/nunopicado/Reusable-Objects/wiki/IRSASignature) represents a RSA signature
 * [IScale](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) represents a serial POS scale
+* [IScaleOutput](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) represents the output of a serial POS scale
+* [ISingle](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Single value
 * [ISMS](https://github.com/nunopicado/Reusable-Objects/wiki/ISMS) represents a SMS
+* [ISMSReport](https://github.com/nunopicado/Reusable-Objects/wiki/ISMSReport) represents the SMS sending report processor in Android
+* [ISMSReportOutput](https://github.com/nunopicado/Reusable-Objects/wiki/ISMSReportOutput) represents the output of the SMS sending report processor in Android
 * [ISNTPTime](https://github.com/nunopicado/Reusable-Objects/wiki/ISNTPTime) represents a SMTP based date
 * [ISoapRequest](https://github.com/nunopicado/Reusable-Objects/wiki/ISoapRequest) represents a SOAP request
+* [IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a String value
 * [IStringMask](https://github.com/nunopicado/Reusable-Objects/wiki/IStringMask) represents a string mask
 * [IStringStat](https://github.com/nunopicado/Reusable-Objects/wiki/IStringStat) represents a string statistics agent
 * [ITimer](https://github.com/nunopicado/Reusable-Objects/wiki/ITimer) represents a timer
@@ -194,4 +216,20 @@ Object Index (Interfaces)
 * [IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a generic value
 * [IVATNumber](https://github.com/nunopicado/Reusable-Objects/wiki/IVATNumber) represents a VAT number
 * [IXPath](https://github.com/nunopicado/Reusable-Objects/wiki/IXPath) represents a XPath browser
+* [IWord](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Word value
 * [IZDate](https://github.com/nunopicado/Reusable-Objects/wiki/IZDate) represents a XML formatted date 
+
+
+Implementation Index (Classes)
+------------------------------
+
+* [TByteSequence, implements IByteSequence](https://github.com/nunopicado/Reusable-Objects/wiki/IByteSequence) Creates a list of bytes from a string or decimal sequence
+
+
+
+Decorators Index
+----------------
+
+* [TAES128, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) Encrypts an IString with AES128 protocol
+* [TBase64, decorates IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) Encodes an IValue<AnsiString> to Base64
+* [TUnBase64, decorates IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) Decodes an IValue<AnsiString> from Base64
