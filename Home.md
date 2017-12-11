@@ -12,7 +12,7 @@ collection contains a great deal of small, highly re-usable classes.
 In each unit you will find as a preffix the list of dependencies, so you can 
 quickly evaluate if it suits your needs.
 
-Under **Test** there is a test project using the **DUnit** testing framework.
+Under **Test** there is a test project using the **DUnitX** testing framework.
 
 
 Installation
