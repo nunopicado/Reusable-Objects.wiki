@@ -308,6 +308,9 @@ Decorators Index
 * [TPTCP7, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns both main and sub parts of a portuguese postal code without the separator
 * [TPTCP4, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns only the main part of a portuguese postal code
 * [TPTCP3, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns only the sub part of a portuguese postal code
+* [TAggregatedIntegerRange, decorates IIntegerRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) allows using IIntegerRange as an aggregated value
+* [TAggregatedFloatRange, implements IFloatRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) allows using IFloatRange as an aggregated value
+* [TAggregatedCharRange, implements ICharRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) allows using ICharRange as an aggregated value
 
 
 Utility classes
