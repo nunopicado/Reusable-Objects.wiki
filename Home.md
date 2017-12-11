@@ -223,65 +223,66 @@ Object Index (Interfaces)
 Implementation Index (Classes)
 ------------------------------
 
+* [TBoolean, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Boolean value
+* [TByte, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Byte value
 * [TByteSequence, implements IByteSequence](https://github.com/nunopicado/Reusable-Objects/wiki/IByteSequence) creates a list of bytes from a string or decimal sequence
-* [TMBReference, implements IMBReference](https://github.com/nunopicado/Reusable-Objects/wiki/IMBReference) generates an MB (Portuguese ATM) payment reference
-* [TMatrix, implements IMatrix](https://github.com/nunopicado/Reusable-Objects/wiki/IMatrix) generic Bidimensional List of items
-* [TMailMessage, implements IMailMessage](https://github.com/nunopicado/Reusable-Objects/wiki/IMailMessage) creates an email message
-* [TMailServer, implements IMailServer](https://github.com/nunopicado/Reusable-Objects/wiki/IMailMessage) handles sending email messages through an email server
-* [TIf, implements IIf](https://github.com/nunopicado/Reusable-Objects/wiki/IIf) returns one of two values based on a condition
-* [TGetHTTP, implements IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) performs a GET action on a given URL
-* [TGeoCoordinate, implements IGeoCoordinate](https://github.com/nunopicado/Reusable-Objects/wiki/IGeoCoordinate) holds a geographical coordinate
-* [TFile, implements IFile](https://github.com/nunopicado/Reusable-Objects/wiki/IFile) opens a file for reading, gets its content and info
-* [TFactory, implements IFactory](https://github.com/nunopicado/Reusable-Objects/wiki/IFactory) implements a generic object factory
-* [TEnum, implements IEnum](https://github.com/nunopicado/Reusable-Objects/wiki/IEnum) retrieves available information to and from an enumerated value
-* [TEmailAddress, implements IEmailAddress](https://github.com/nunopicado/Reusable-Objects/wiki/IEmailAddress) handles email address string values
-* [TDisplay, implements IDisplay](https://github.com/nunopicado/Reusable-Objects/wiki/IDisplay) handles communication with a Client Display
-* [TDate, implements IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) handles a date/time value
-* [TDecorableDate, implements IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) allows fast decorating IDate
-* [TDataStream, implements IDataStream](https://github.com/nunopicado/Reusable-Objects/wiki/IDataStream) holds a datastream, created from and saved to various formats and sources
-* [TCurrency, implements ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) holds a currency value
-* [TDecorableCurrency, implements ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) allows fast decorating ICurrency
-* [TCSVString, implements ICSVString](https://github.com/nunopicado/Reusable-Objects/wiki/ICSVString) handles a comma delimited string
-* [TCryptString, implements ICryptString](https://github.com/nunopicado/Reusable-Objects/wiki/ICryptString) encrypts and decrypts a string
-* [TError, implements IError](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) handles a validation constraint error
-* [TErrorList, implements IErrorList](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) handles a validation constraint error list
-* [TGenericConstraint, implements IConstraint](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) handles a validation constraint
+* [TCertificate, implements ICertificate](https://github.com/nunopicado/Reusable-Objects/wiki/ICertificate) handles a security certificate data using WinCrypt
+* [TChar, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Char value
+* [TCharRange, implements ICharRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) handles a range of Char ordinal values
 * [TConstraintResult, implements IConstraintResult](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) handles the result output of a validation constraint
 * [TConstraints, implements IConstraints](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) handles a list of validation constraints
-* [TCertificate, implements ICertificate](https://github.com/nunopicado/Reusable-Objects/wiki/ICertificate) handles a security certificate data using WinCrypt
-* [TZDate, implements IZDate](https://github.com/nunopicado/Reusable-Objects/wiki/IZDate) returns a date converted to XML ready date format
-* [TXPath, implements IXPath](https://github.com/nunopicado/Reusable-Objects/wiki/IXPath) browses for XML nodes using XPath
-* [TValue, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a generic value
-* [TBoolean, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Boolean value
-* [TChar, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Char value
-* [TString, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a String value
-* [TByte, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Byte value
-* [TWord, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Byte value
-* [TLongWord, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a LongWord value
-* [TInteger, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds an Integer value
-* [TInt64, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds an Int64 value
-* [TReal, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Real value
-* [TSingle, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Single value
-* [TDouble, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Double value
-* [TURL, implements IURL](https://github.com/nunopicado/Reusable-Objects/wiki/IURL) holds an URL, allows its validation
-* [TStringStat, implements IStringStat](https://github.com/nunopicado/Reusable-Objects/wiki/IStringStat) returns statistics for a string
-* [TStringMask, implements IStringMask](https://github.com/nunopicado/Reusable-Objects/wiki/IStringMask) applies a mask to a given string
+* [TCryptString, implements ICryptString](https://github.com/nunopicado/Reusable-Objects/wiki/ICryptString) encrypts and decrypts a string
+* [TCSVString, implements ICSVString](https://github.com/nunopicado/Reusable-Objects/wiki/ICSVString) handles a comma delimited string
+* [TCurrency, implements ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) holds a currency value
+* [TDataStream, implements IDataStream](https://github.com/nunopicado/Reusable-Objects/wiki/IDataStream) holds a datastream, created from and saved to various formats and sources
+* [TDate, implements IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) handles a date/time value
+* [TDecorableCurrency, implements ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) allows fast decorating ICurrency
+* [TDecorableDate, implements IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) allows fast decorating IDate
 * [TDecorableIString, implements IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) allows fast decorating IString
-* [TSoapRequest, implements ISoapRequest](https://github.com/nunopicado/Reusable-Objects/wiki/ISoapRequest) handles a SOAP request, and its response
-* [TSNTPTime, implements ISNTPTime](https://github.com/nunopicado/Reusable-Objects/wiki/ISNTPTime) fetches a date/time value from a specified NTP server
-* [TSNTPTimePool, implements ISNTPTime](https://github.com/nunopicado/Reusable-Objects/wiki/ISNTPTime) fetches a date/time value from a list of NTP servers
-* [TScale, implements IScale](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) handles communication with a serial scale
-* [TRSASignature, implements IRSASignature](https://github.com/nunopicado/Reusable-Objects/wiki/IRSASignature) signs a string with RSA protocol
+* [TDecorablePostalCode, implements IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) allows fast decorating IPostalCode
+* [TDisplay, implements IDisplay](https://github.com/nunopicado/Reusable-Objects/wiki/IDisplay) handles communication with a Client Display
+* [TDouble, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Double value
+* [TEmailAddress, implements IEmailAddress](https://github.com/nunopicado/Reusable-Objects/wiki/IEmailAddress) handles email address string values
+* [TEnum, implements IEnum](https://github.com/nunopicado/Reusable-Objects/wiki/IEnum) retrieves available information to and from an enumerated value
+* [TError, implements IError](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) handles a validation constraint error
+* [TErrorList, implements IErrorList](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) handles a
+validation constraint error list
+* [TFactory, implements IFactory](https://github.com/nunopicado/Reusable-Objects/wiki/IFactory) implements a generic object factory
+* [TFile, implements IFile](https://github.com/nunopicado/Reusable-Objects/wiki/IFile) opens a file for reading, gets its content and info
+* [TFloatRange, implements IFloatRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) handles a range of Float ordinal values
+* [TGenericConstraint, implements IConstraint](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) handles a validation constraint
+* [TGeoCoordinate, implements IGeoCoordinate](https://github.com/nunopicado/Reusable-Objects/wiki/IGeoCoordinate) holds a geographical coordinate
+* [TGetHTTP, implements IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) performs a GET action on a given URL
+* [TIf, implements IIf](https://github.com/nunopicado/Reusable-Objects/wiki/IIf) returns one of two values based on a condition
+* [TInt64, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds an Int64 value
+* [TInteger, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds an Integer value
+* [TIntegerRange, implements IIntegerRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) handles a range of Integer ordinal values
+* [TLongWord, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a LongWord value
+* [TMailMessage, implements IMailMessage](https://github.com/nunopicado/Reusable-Objects/wiki/IMailMessage) creates an email message
+* [TMailServer, implements IMailServer](https://github.com/nunopicado/Reusable-Objects/wiki/IMailMessage) handles sending email messages through an email server
+* [TMatrix, implements IMatrix](https://github.com/nunopicado/Reusable-Objects/wiki/IMatrix) generic Bidimensional List of items
+* [TMBReference, implements IMBReference](https://github.com/nunopicado/Reusable-Objects/wiki/IMBReference) generates an MB (Portuguese ATM) payment reference
 * [TNetworkNode, implements INetworkNode](https://github.com/nunopicado/Reusable-Objects/wiki/INetworkNode) handles a network device node
 * [TPostalAddress, implements IPostalAddress](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalAddress) handles postal address values
 * [TPTPostalCode, implements IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) handles portuguese postal codes
-* [TDecorablePostalCode, implements IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) allows fast decorating IPostalCode
 * [TPTVATNumber, implements IVATNumber](https://github.com/nunopicado/Reusable-Objects/wiki/IVATNumber) handles a portuguese VAT number
 * [TRandomKey, implements IRandomKey](https://github.com/nunopicado/Reusable-Objects/wiki/IRandomKey) generates a random key with a determined number of bits
 * [TRange, implements IIntegerRange, IFloatRange, ICharRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) handles a range of Integer, Float or Char ordinal values
-* [TIntegerRange, implements IIntegerRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) handles a range of Integer ordinal values
-* [TFloatRange, implements IFloatRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) handles a range of Float ordinal values
-* [TCharRange, implements ICharRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) handles a range of Char ordinal values
+* [TReal, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Real value
+* [TRSASignature, implements IRSASignature](https://github.com/nunopicado/Reusable-Objects/wiki/IRSASignature) signs a string with RSA protocol
+* [TScale, implements IScale](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) handles communication with a serial scale
+* [TSingle, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Single value
+* [TSNTPTime, implements ISNTPTime](https://github.com/nunopicado/Reusable-Objects/wiki/ISNTPTime) fetches a date/time value from a specified NTP server
+* [TSNTPTimePool, implements ISNTPTime](https://github.com/nunopicado/Reusable-Objects/wiki/ISNTPTime) fetches a date/time value from a list of NTP servers
+* [TSoapRequest, implements ISoapRequest](https://github.com/nunopicado/Reusable-Objects/wiki/ISoapRequest) handles a SOAP request, and its response
+* [TString, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a String value
+* [TStringMask, implements IStringMask](https://github.com/nunopicado/Reusable-Objects/wiki/IStringMask) applies a mask to a given string
+* [TStringStat, implements IStringStat](https://github.com/nunopicado/Reusable-Objects/wiki/IStringStat) returns statistics for a string
+* [TValue, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a generic value
+* [TURL, implements IURL](https://github.com/nunopicado/Reusable-Objects/wiki/IURL) holds an URL, allows its validation
+* [TWord, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Byte value
+* [TXPath, implements IXPath](https://github.com/nunopicado/Reusable-Objects/wiki/IXPath) browses for XML nodes using XPath
+* [TZDate, implements IZDate](https://github.com/nunopicado/Reusable-Objects/wiki/IZDate) returns a date converted to XML ready date format
 
 
 Decorators Index
