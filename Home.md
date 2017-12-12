@@ -151,7 +151,7 @@ group of objects)
 * **Intf** is the folder where all interface units are located
 
 
-Object Index (Interfaces)
+Object index (Interfaces)
 -------------------------
 
 * [IBoolean](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Boolean value
@@ -220,7 +220,7 @@ Object Index (Interfaces)
 * [IZDate](https://github.com/nunopicado/Reusable-Objects/wiki/IZDate) represents a XML formatted date 
 
 
-Implementation Index (Classes)
+Implementation index (Classes)
 ------------------------------
 
 * [TBoolean, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Boolean value
@@ -285,7 +285,7 @@ validation constraint error list
 * [TZDate, implements IZDate](https://github.com/nunopicado/Reusable-Objects/wiki/IZDate) returns a date converted to XML ready date format
 
 
-Decorators Index
+Decorators index
 ----------------
 
 * [TAES128, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) encrypts an IString with AES128 protocol
@@ -314,7 +314,14 @@ Decorators Index
 * [TZipString, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) compresses an IString with ZIP algorithm
 
 
-Utility classes
----------------
+Utility classes index
+---------------------
 
 * [Using](https://github.com/nunopicado/Reusable-Objects/wiki/Using) allows performing a set of instructions on an un-interfaced class, while handling freeing that class memory automatically when all instructions are completed
+
+
+Null Objects index
+------------------
+
+* [TNullCoordinate, implements IGeoCoordinate](https://github.com/nunopicado/Reusable-Objects/wiki/IGeoCoordinate) 
+* [TNullPostalCode, implements IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) 
