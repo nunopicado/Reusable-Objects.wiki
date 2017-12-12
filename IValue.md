@@ -127,7 +127,27 @@ ___
 Decorates IString, cutting its characters except the specified number (from the left)
 
 ___
+### **`TDefault`** 
+Decorates IString, applying a default value if the origin value is empty
+
+___
+### **`TGroupDigits`** 
+Decorates IString, splitting its characters into groups of a specified size
+
+___
+### **`TNumbersOnly`** 
+Decorates IString, stripping its value of any non numeric character
+
+___
 ### **`TUnBase64`** 
 Decorates IAnsiString, decrypting its value from Base64
+
+___
+### **`TUnZipString`** 
+Decorates IAnsiString, unzipping its value
+
+___
+### **`TZipString`** 
+Decorates IAnsiString, zipping its value
 
 ___
