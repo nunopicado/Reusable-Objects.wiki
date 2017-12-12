@@ -294,7 +294,7 @@ Decorators index
 * [TAggregatedFloatRange, implements IFloatRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) allows using IFloatRange as an aggregated value
 * [TAggregatedIntegerRange, decorates IIntegerRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) allows using IIntegerRange as an aggregated value
 * [TAutoRequest, decorates IScale](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) performs a timed repetitive request to a scale, initiated upon connection
-* [TBase64, decorates IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) encodes an IValue<AnsiString> to Base64
+* [TBase64, decorates IAnsiString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) encodes an IValue<AnsiString> to Base64
 * [TCut, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) cuts from the end of a string value a specified number of characters
 * [TDaysAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of days spanned between an IDate and the current date
 * [TDefault, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) returns a default string value when the decorated string is empty
@@ -307,7 +307,7 @@ Decorators index
 * [TPTCP4, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns only the main part of a portuguese postal code
 * [TPTCP7, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns both main and sub parts of a portuguese postal code without the separator
 * [TTax, decorates ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) performs a tax calculation on an ICurrency object
-* [TUnBase64, decorates IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) decodes an IValue<AnsiString> from Base64
+* [TUnBase64, decorates IAnsiString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) decodes an IValue<AnsiString> from Base64
 * [TUnZipString, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) decompresses an IString with ZIP algorithm
 * [TUTC, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns a date converted to UTC timezone
 * [TWeeksAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of weeks spanned between an IDate and the current date
