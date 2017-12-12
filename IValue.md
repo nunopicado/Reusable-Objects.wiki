@@ -123,6 +123,10 @@ ___
 Decorates IAnsiString, encrypting its value in Base64
 
 ___
+### **`TCut`** 
+Decorates IString, cutting its characters except the specified number (from the left)
+
+___
 ### **`TUnBase64`** 
 Decorates IAnsiString, decrypting its value from Base64
 
