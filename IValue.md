@@ -80,3 +80,19 @@ begin
 * `TReal`       = `TValue<Real>`
 * `TSingle`     = `TValue<Single>`
 * `TDouble`     = `TValue<Double>`
+
+
+### **`TDecorableIString`**
+Facilitates using the (Fast Decorators)[https://github.com/nunopicado/FastDecorators] technique on IString
+
+
+### **`TGetHTTP`**
+Creates an IString from the content of an HTTP page, using the Http GET method
+
+##### Usage
+
+```delphi
+  memo1.Text := TGetHTTP.New(
+    'http://www.ctt.pt/pdcp/xml_pdcp?incodpos=3750143'
+  ).Value;
+```
