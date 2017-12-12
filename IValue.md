@@ -81,11 +81,11 @@ begin
 * `TSingle`     = `TValue<Single>`
 * `TDouble`     = `TValue<Double>`
 
-
+___
 ### **`TDecorableIString`**
-Facilitates using the (Fast Decorators)[https://github.com/nunopicado/FastDecorators] technique on IString
+Facilitates using the [Fast Decorators](https://github.com/nunopicado/FastDecorators) technique on IString
 
-
+___
 ### **`TGetHTTP`**
 Creates an IString from the content of an HTTP page, using the Http GET method
 
@@ -96,3 +96,34 @@ Creates an IString from the content of an HTTP page, using the Http GET method
     'http://www.ctt.pt/pdcp/xml_pdcp?incodpos=3750143'
   ).Value;
 ```
+
+___
+### **`TSafeNodeText`**
+Creates an IString from the Text field of an IXMLNode if the node is valid, or with a default content if it is not
+
+##### Usage
+
+```delphi
+  edit1.Text := TSafeNodeText.New(
+    SomeIXMLNode,
+    'Default Value'
+  ).Value;
+```
+
+***
+
+Decorators
+----------
+
+### **`TAES128`** 
+Decorates IString, encrypting its value with AES128 protocol
+
+___
+### **`TBase64`** 
+Decorates IAnsiString, encrypting its value in Base64
+
+___
+### **`TUnBase64`** 
+Decorates IAnsiString, decrypting its value from Base64
+
+___
