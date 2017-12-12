@@ -270,6 +270,7 @@ validation constraint error list
 * [TRange, implements IIntegerRange, IFloatRange, ICharRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) handles a range of Integer, Float or Char ordinal values
 * [TReal, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Real value
 * [TRSASignature, implements IRSASignature](https://github.com/nunopicado/Reusable-Objects/wiki/IRSASignature) signs a string with RSA protocol
+* [TSafeNodeText, implements IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) returns a XML Node Text, or a default value if Node is not valid
 * [TScale, implements IScale](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) handles communication with a serial scale
 * [TSingle, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Single value
 * [TSNTPTime, implements ISNTPTime](https://github.com/nunopicado/Reusable-Objects/wiki/ISNTPTime) fetches a date/time value from a specified NTP server
