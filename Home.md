@@ -161,6 +161,7 @@ Object index (Interfaces)
 * [IChar](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Char value
 * [ICharRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) represents a range of Char values
 * [IClipboard](https://github.com/nunopicado/Reusable-Objects/wiki/IClipboard) represents the OS clipboard area
+* [IColor](https://github.com/nunopicado/Reusable-Objects/wiki/IColor) represents a VCL TColor
 * [ICOMPort](https://github.com/nunopicado/Reusable-Objects/wiki/ICOMPort) represents a COM port
 * [IConstraint](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) represents a validation constraint
 * [IConstraintResult](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) represents the result output of a validation constraint
@@ -202,6 +203,7 @@ Object index (Interfaces)
 * [IRSASignature](https://github.com/nunopicado/Reusable-Objects/wiki/IRSASignature) represents a RSA signature
 * [IScale](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) represents a serial POS scale
 * [IScaleOutput](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) represents the output of a serial POS scale
+* [IShiftKeys](https://github.com/nunopicado/Reusable-Objects/wiki/IShiftKeys) represents the current state of a computer's shift keys
 * [ISingle](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Single value
 * [ISMS](https://github.com/nunopicado/Reusable-Objects/wiki/ISMS) represents a SMS
 * [ISMSReport](https://github.com/nunopicado/Reusable-Objects/wiki/ISMSReport) represents the SMS sending report processor in Android
@@ -253,6 +255,7 @@ validation constraint error list
 * [TGenericConstraint, implements IConstraint](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) handles a validation constraint
 * [TGeoCoordinate, implements IGeoCoordinate](https://github.com/nunopicado/Reusable-Objects/wiki/IGeoCoordinate) holds a geographical coordinate
 * [TGetHTTP, implements IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) performs a GET action on a given URL
+* [THexColor, implements IColor](https://github.com/nunopicado/Reusable-Objects/wiki/IColor) converts from a Hex color string to a VCL TColor
 * [TIf, implements IIf](https://github.com/nunopicado/Reusable-Objects/wiki/IIf) returns one of two values based on a condition
 * [TInt64, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds an Int64 value
 * [TInteger, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds an Integer value
@@ -272,6 +275,7 @@ validation constraint error list
 * [TRSASignature, implements IRSASignature](https://github.com/nunopicado/Reusable-Objects/wiki/IRSASignature) signs a string with RSA protocol
 * [TSafeNodeText, implements IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) returns a XML Node Text, or a default value if Node is not valid
 * [TScale, implements IScale](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) handles communication with a serial scale
+* [TShiftKeys, implements IShiftKeys](https://github.com/nunopicado/Reusable-Objects/wiki/IShiftKeys) returns the current state of the computer's shift keys
 * [TSingle, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Single value
 * [TSNTPTime, implements ISNTPTime](https://github.com/nunopicado/Reusable-Objects/wiki/ISNTPTime) fetches a date/time value from a specified NTP server
 * [TSNTPTimePool, implements ISNTPTime](https://github.com/nunopicado/Reusable-Objects/wiki/ISNTPTime) fetches a date/time value from a list of NTP servers
