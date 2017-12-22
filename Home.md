@@ -154,6 +154,7 @@ group of objects)
 Object index (Interfaces)
 -------------------------
 
+* [IBitmap](https://github.com/nunopicado/Reusable-Objects/wiki/IBitmap) represents a VCL Bitmap
 * [IBoolean](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Boolean value
 * [IByte](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Byte value
 * [IByteSequence](https://github.com/nunopicado/Reusable-Objects/wiki/IByteSequence) represents a byte sequence
@@ -183,6 +184,7 @@ Object index (Interfaces)
 * [IFloatRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) represents a range of Extended values
 * [IGeoCoordinate](https://github.com/nunopicado/Reusable-Objects/wiki/IGeoCoordinate) represents a geographical coordinate
 * [IHideable](https://github.com/nunopicado/Reusable-Objects/wiki/IHideable) represents an hideable visual object
+* [IIcon](https://github.com/nunopicado/Reusable-Objects/wiki/IIcon) represents a VCL-based Icon
 * [IIf](https://github.com/nunopicado/Reusable-Objects/wiki/IIf) represents a conditional value
 * [IIfFactory](https://github.com/nunopicado/Reusable-Objects/wiki/IIf) represents a factory that created the IIf object
 * [IInt64](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents an Int64 value
@@ -225,6 +227,7 @@ Object index (Interfaces)
 Implementation index (Classes)
 ------------------------------
 
+* [TBitmapFromFile, implements IBitmap](https://github.com/nunopicado/Reusable-Objects/wiki/IBitmap) opens an image file into its bitmap representation
 * [TBoolean, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Boolean value
 * [TByte, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Byte value
 * [TByteSequence, implements IByteSequence](https://github.com/nunopicado/Reusable-Objects/wiki/IByteSequence) creates a list of bytes from a string or decimal sequence
@@ -256,6 +259,7 @@ validation constraint error list
 * [TGeoCoordinate, implements IGeoCoordinate](https://github.com/nunopicado/Reusable-Objects/wiki/IGeoCoordinate) holds a geographical coordinate
 * [TGetHTTP, implements IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) performs a GET action on a given URL
 * [THexColor, implements IColor](https://github.com/nunopicado/Reusable-Objects/wiki/IColor) converts from a Hex color string to a VCL TColor
+* [TIconFromBitmap, implements IIcon](https://github.com/nunopicado/Reusable-Objects/wiki/IIcon) converts a bitmap into an icon
 * [TIf, implements IIf](https://github.com/nunopicado/Reusable-Objects/wiki/IIf) returns one of two values based on a condition
 * [TInt64, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds an Int64 value
 * [TInteger, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds an Integer value
@@ -310,6 +314,7 @@ Decorators index
 * [TPTCP3, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns only the sub part of a portuguese postal code
 * [TPTCP4, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns only the main part of a portuguese postal code
 * [TPTCP7, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns both main and sub parts of a portuguese postal code without the separator
+* [TResize, decorates IBitmap](https://github.com/nunopicado/Reusable-Objects/wiki/IBitmap) resizes a given bitmap
 * [TTax, decorates ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) performs a tax calculation on an ICurrency object
 * [TUnBase64, decorates IAnsiString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) decodes an IValue<AnsiString> from Base64
 * [TUnZipString, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) decompresses an IString with ZIP algorithm
