@@ -309,6 +309,7 @@ Decorators index
 * [TDiscount, decorates ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) performs a discount calculation on an ICurrency object
 * [TFormattedDate, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns a date in a specified format
 * [TGroupDigits, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) groups characters on a string in a specified number of characters per group
+* [TInitialCaps, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) capitalizes the first letter of each word
 * [TMonthsAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of months spanned between an IDate and the current date
 * [TNumbersOnly, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) strips an IString of any non numeric characters
 * [TPTCP3, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns only the sub part of a portuguese postal code
