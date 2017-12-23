@@ -135,6 +135,10 @@ ___
 Decorates IString, splitting its characters into groups of a specified size
 
 ___
+### **`TInitialCaps`** 
+Decorates IString, capitalizing the first letter of every word
+
+___
 ### **`TNumbersOnly`** 
 Decorates IString, stripping its value of any non numeric character
 
