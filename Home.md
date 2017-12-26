@@ -336,3 +336,9 @@ Null Objects index
 
 * [TNullCoordinate, implements IGeoCoordinate](https://github.com/nunopicado/Reusable-Objects/wiki/IGeoCoordinate) 
 * [TNullPostalCode, implements IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) 
+
+
+Records
+-------
+
+* [TTriplet](https://github.com/nunopicado/Reusable-Objects/wiki/TTriplet) is a generic three field record
