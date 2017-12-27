@@ -205,6 +205,8 @@ Object index (Interfaces)
 * [IRSASignature](https://github.com/nunopicado/Reusable-Objects/wiki/IRSASignature) represents a RSA signature
 * [IScale](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) represents a serial POS scale
 * [IScaleOutput](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) represents the output of a serial POS scale
+* [IShell](https://github.com/nunopicado/Reusable-Objects/wiki/IShell) represents a shell session
+* [IShellOutput](https://github.com/nunopicado/Reusable-Objects/wiki/IShell) represents a shell session output
 * [IShiftKeys](https://github.com/nunopicado/Reusable-Objects/wiki/IShiftKeys) represents the current state of a computer's shift keys
 * [ISingle](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Single value
 * [ISMS](https://github.com/nunopicado/Reusable-Objects/wiki/ISMS) represents a SMS
@@ -270,6 +272,7 @@ validation constraint error list
 * [TMatrix, implements IMatrix](https://github.com/nunopicado/Reusable-Objects/wiki/IMatrix) generic Bidimensional List of items
 * [TMBReference, implements IMBReference](https://github.com/nunopicado/Reusable-Objects/wiki/IMBReference) generates an MB (Portuguese ATM) payment reference
 * [TNetworkNode, implements INetworkNode](https://github.com/nunopicado/Reusable-Objects/wiki/INetworkNode) handles a network device node
+* [TPipedShell, implements IShell](https://github.com/nunopicado/Reusable-Objects/wiki/IShell) allows running commands in a shell session, sending the output result to an IShellResult
 * [TPostalAddress, implements IPostalAddress](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalAddress) handles postal address values
 * [TPTPostalCode, implements IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) handles portuguese postal codes
 * [TPTVATNumber, implements IVATNumber](https://github.com/nunopicado/Reusable-Objects/wiki/IVATNumber) handles a portuguese VAT number
@@ -279,6 +282,7 @@ validation constraint error list
 * [TRSASignature, implements IRSASignature](https://github.com/nunopicado/Reusable-Objects/wiki/IRSASignature) signs a string with RSA protocol
 * [TSafeNodeText, implements IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) returns a XML Node Text, or a default value if Node is not valid
 * [TScale, implements IScale](https://github.com/nunopicado/Reusable-Objects/wiki/IScale) handles communication with a serial scale
+* [TShell, implements IShell](https://github.com/nunopicado/Reusable-Objects/wiki/IShell) allows running commands in a shell session
 * [TShiftKeys, implements IShiftKeys](https://github.com/nunopicado/Reusable-Objects/wiki/IShiftKeys) returns the current state of the computer's shift keys
 * [TSingle, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Single value
 * [TSNTPTime, implements ISNTPTime](https://github.com/nunopicado/Reusable-Objects/wiki/ISNTPTime) fetches a date/time value from a specified NTP server
