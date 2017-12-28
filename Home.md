@@ -265,6 +265,7 @@ validation constraint error list
 * [TIf, implements IIf](https://github.com/nunopicado/Reusable-Objects/wiki/IIf) returns one of two values based on a condition
 * [TInt64, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds an Int64 value
 * [TInteger, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds an Integer value
+* [TIntegerList, implements Spring.Collections.IEnumerable<T>](https://github.com/nunopicado/Reusable-Objects/wiki/TIntegerList) generates a list of integers based on a criteria string
 * [TIntegerRange, implements IIntegerRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) handles a range of Integer ordinal values
 * [TLongWord, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a LongWord value
 * [TMailMessage, implements IMailMessage](https://github.com/nunopicado/Reusable-Objects/wiki/IMailMessage) creates an email message
