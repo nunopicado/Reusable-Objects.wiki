@@ -215,6 +215,7 @@ Object index (Interfaces)
 * [ISNTPTime](https://github.com/nunopicado/Reusable-Objects/wiki/ISNTPTime) represents a SMTP based date
 * [ISoapRequest](https://github.com/nunopicado/Reusable-Objects/wiki/ISoapRequest) represents a SOAP request
 * [IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a String value
+* [IStringList](https://github.com/nunopicado/Reusable-Objects/wiki/IStringList) represents a list of strings
 * [IStringMask](https://github.com/nunopicado/Reusable-Objects/wiki/IStringMask) represents a string mask
 * [IStringStat](https://github.com/nunopicado/Reusable-Objects/wiki/IStringStat) represents a string statistics agent
 * [ITimer](https://github.com/nunopicado/Reusable-Objects/wiki/ITimer) represents a timer
@@ -290,6 +291,7 @@ validation constraint error list
 * [TSNTPTimePool, implements ISNTPTime](https://github.com/nunopicado/Reusable-Objects/wiki/ISNTPTime) fetches a date/time value from a list of NTP servers
 * [TSoapRequest, implements ISoapRequest](https://github.com/nunopicado/Reusable-Objects/wiki/ISoapRequest) handles a SOAP request, and its response
 * [TString, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a String value
+* [TStringList, implements IStringList](https://github.com/nunopicado/Reusable-Objects/wiki/IStringList) holds several strings as a enumerable list
 * [TStringMask, implements IStringMask](https://github.com/nunopicado/Reusable-Objects/wiki/IStringMask) applies a mask to a given string
 * [TStringStat, implements IStringStat](https://github.com/nunopicado/Reusable-Objects/wiki/IStringStat) returns statistics for a string
 * [TValue, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a generic value
