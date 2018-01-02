@@ -313,6 +313,7 @@ Decorators index
 * [TDefault, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) returns a default string value when the decorated string is empty
 * [TDiscount, decorates ICurrency](https://github.com/nunopicado/Reusable-Objects/wiki/ICurrency) performs a discount calculation on an ICurrency object
 * [TFormattedDate, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns a date in a specified format
+* [TFullDateTime, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns a date in a full sortable format 'yyyy-mm-dd hh:nn:ss'
 * [TGroupDigits, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) groups characters on a string in a specified number of characters per group
 * [TInitialCaps, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) capitalizes the first letter of each word
 * [TMonthsAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of months spanned between an IDate and the current date
