@@ -161,6 +161,7 @@ Object index (Interfaces)
 * [ICertificate](https://github.com/nunopicado/Reusable-Objects/wiki/ICertificate) represents a security certificate
 * [IChar](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Char value
 * [ICharRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) represents a range of Char values
+* [ICheckedValue](https://github.com/nunopicado/Reusable-Objects/wiki/ICheckedValue) extends IValue with an aggregated boolean field
 * [IClipboard](https://github.com/nunopicado/Reusable-Objects/wiki/IClipboard) represents the OS clipboard area
 * [IColor](https://github.com/nunopicado/Reusable-Objects/wiki/IColor) represents a VCL TColor
 * [ICOMPort](https://github.com/nunopicado/Reusable-Objects/wiki/ICOMPort) represents a COM port
@@ -237,6 +238,7 @@ Implementation index (Classes)
 * [TCertificate, implements ICertificate](https://github.com/nunopicado/Reusable-Objects/wiki/ICertificate) handles a security certificate data using WinCrypt
 * [TChar, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Char value
 * [TCharRange, implements ICharRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) handles a range of Char ordinal values
+* [TCheckedValue, implements ICheckedValue](https://github.com/nunopicado/Reusable-Objects/wiki/ICheckedValue) extends TValue with an aggregated boolean field
 * [TConstraintResult, implements IConstraintResult](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) handles the result output of a validation constraint
 * [TConstraints, implements IConstraints](https://github.com/nunopicado/Reusable-Objects/wiki/IConstraints) handles a list of validation constraints
 * [TCryptString, implements ICryptString](https://github.com/nunopicado/Reusable-Objects/wiki/ICryptString) encrypts and decrypts a string
@@ -268,6 +270,7 @@ validation constraint error list
 * [TInteger, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds an Integer value
 * [TIntegerList, implements Spring.Collections.IEnumerable<T>](https://github.com/nunopicado/Reusable-Objects/wiki/TIntegerList) generates a list of integers based on a criteria string
 * [TIntegerRange, implements IIntegerRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) handles a range of Integer ordinal values
+* [TString, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) returns the name of the DLL executing this object
 * [TLongWord, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a LongWord value
 * [TMailMessage, implements IMailMessage](https://github.com/nunopicado/Reusable-Objects/wiki/IMailMessage) creates an email message
 * [TMailServer, implements IMailServer](https://github.com/nunopicado/Reusable-Objects/wiki/IMailMessage) handles sending email messages through an email server
