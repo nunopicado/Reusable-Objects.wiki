@@ -322,6 +322,7 @@ Decorators index
 * [TGroupDigits, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) groups characters on a string in a specified number of characters per group
 * [TInitialCaps, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) capitalizes the first letter of each word
 * [TMonthsAge, decorates IDate](https://github.com/nunopicado/Reusable-Objects/wiki/IDate) returns number of months spanned between an IDate and the current date
+* [TNextAlphaNumber, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) returns the next 'number' in an alphabetic numbering system based on A-Z values
 * [TNumbersOnly, decorates IString](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) strips an IString of any non numeric characters
 * [TPTCP3, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns only the sub part of a portuguese postal code
 * [TPTCP4, decorates IPostalCode](https://github.com/nunopicado/Reusable-Objects/wiki/IPostalCode) returns only the main part of a portuguese postal code
