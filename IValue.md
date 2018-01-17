@@ -123,6 +123,10 @@ ___
 Decorates IAnsiString, encrypting its value in Base64
 
 ___
+### **`TCheckedValue`** 
+Extends TValue<T> with support for ICheckedValue<T>
+
+
 ### **`TCut`** 
 Decorates IString, cutting its characters except the specified number (from the left)
 
@@ -139,6 +143,10 @@ ___
 Decorates IString, capitalizing the first letter of every word
 
 ___
+### **`TNextAlphaNumber`** 
+Returns the next 'number' in an alphabetic numbering system based on A-Z values
+
+
 ### **`TNumbersOnly`** 
 Decorates IString, stripping its value of any non numeric character
 
