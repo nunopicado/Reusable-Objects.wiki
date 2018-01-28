@@ -158,6 +158,7 @@ Object index (Interfaces)
 * [IBoolean](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Boolean value
 * [IByte](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Byte value
 * [IByteSequence](https://github.com/nunopicado/Reusable-Objects/wiki/IByteSequence) represents a byte sequence
+* [ICase](https://github.com/nunopicado/Reusable-Objects/wiki/ICase) represents a Case statement for any given type
 * [ICertificate](https://github.com/nunopicado/Reusable-Objects/wiki/ICertificate) represents a security certificate
 * [IChar](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) represents a Char value
 * [ICharRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) represents a range of Char values
@@ -235,6 +236,8 @@ Implementation index (Classes)
 * [TBoolean, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Boolean value
 * [TByte, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Byte value
 * [TByteSequence, implements IByteSequence](https://github.com/nunopicado/Reusable-Objects/wiki/IByteSequence) creates a list of bytes from a string or decimal sequence
+* [TCase, implements ICase](https://github.com/nunopicado/Reusable-Objects/wiki/ICase) tests a reference value against a list and performs the  **)
+(**                 correspondent action
 * [TCertificate, implements ICertificate](https://github.com/nunopicado/Reusable-Objects/wiki/ICertificate) handles a security certificate data using WinCrypt
 * [TChar, implements IValue](https://github.com/nunopicado/Reusable-Objects/wiki/IValue) holds a Char value
 * [TCharRange, implements ICharRange](https://github.com/nunopicado/Reusable-Objects/wiki/IRange) handles a range of Char ordinal values
